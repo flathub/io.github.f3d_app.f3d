@@ -53,8 +53,8 @@ modules:
       - /share/hdf5_examples
     sources:
       - type: archive
-        url: https://github.com/HDFGroup/hdf5/archive/refs/tags/2.3.0.tar.gz
-        sha256: 573b08cf98e95254bf6782e5278f9a8fed32fb7d9d0d5cb94c984e2afd9ed8d9
+        url: https://github.com/HDFGroup/hdf5/archive/refs/tags/2.3.1.tar.gz
+        sha256: 2bd001544e1983aded240594d362ea774973ed75573f50ebb664574e31c61c08
         x-checker-data:
           type: anitya
           project-id: 1303
@@ -237,8 +237,8 @@ modules:
       - -DVTK_SMP_ENABLE_TBB=ON
     sources:
       - type: archive
-        url: https://www.vtk.org/files/release/9.7/VTK-9.7.2.tar.gz
-        sha256: fecef55df5caec6298ce190024060a90ce3bb515033c0f18968b9ab5c12bf796
+        url: https://www.vtk.org/files/release/9.7/VTK-9.7.3.tar.gz
+        sha256: 2077156a0464382b36e88cf105e8ac82117ac65ea7dc317c05e70480a28df27d
         x-checker-data:
           type: anitya
           project-id: 15084
